@@ -1,24 +1,23 @@
 # Micheale Zeray — Cybersecurity Portfolio
 
-A responsive, dark futuristic portfolio website with a personal portrait, animated hero, terminal-inspired visual, projects, skills, learning milestones, blog, contact form preview, and sign-in/registration UI preview.
+## Update the existing GitHub Pages website
 
-## Open locally
-1. Extract this folder from the ZIP.
-2. Open `index.html` in a modern browser.
+1. Download and extract this ZIP on your computer.
+2. Open https://github.com/michael12-sudo/michael12-sudo.github.io
+3. Click **Add file → Upload files**.
+4. Open the extracted folder and select the files inside it (do not upload the ZIP itself, and do not upload the enclosing folder).
+5. Drag the selected files into GitHub's upload area. If prompted about replacing files, keep the updated versions.
+6. Enter the commit message `Update cybersecurity portfolio`.
+7. Commit to the repository's publishing branch (usually `main`) or follow the pull-request option GitHub presents.
+8. Wait a few minutes, then open https://michael12-sudo.github.io/ and hard-refresh with **Ctrl + Shift + R**.
 
-For a local web server (recommended), run this command inside the folder:
+## Included
+- `index.html` — portfolio content, profile, projects, certificates, blog, contact section, LinkedIn link and cybersecurity newsroom
+- `style.css` — responsive dark modern styling and animations
+- `script.js` — interactions and live-feed refresh logic
+- `micheale-profile.jpg` and `cyber-hero.png` — local visual assets
 
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-## Publish online
-You can publish the static website with GitHub Pages, Netlify, or another static hosting provider. Keep `index.html`, `style.css`, `script.js`, `cyber-hero.png`, and `micheale-profile.jpg` together in the same folder.
-
-## Important
-- The contact form is a front-end demo and does not deliver messages. Connect a form provider or backend to enable delivery.
-- Sign-in and registration are visual demos only. They do not authenticate users. Do not enter real passwords; a secure server-side authentication system is required for real accounts.
-- Edit sample project descriptions, skills, and certificate placeholders so the published site accurately reflects your real work and credentials.
-- The website loads Google Fonts when internet access is available; fallback fonts are included.
+## Important notes
+- The login/registration UI is explicitly a front-end demo and does not authenticate users or store accounts.
+- The contact form is a front-end demo unless connected to a form service/backend.
+- Live headlines depend on external RSS and conversion services, so they may fail temporarily; the page includes source links.
