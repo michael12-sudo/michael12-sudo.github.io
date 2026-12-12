@@ -46,7 +46,7 @@ $('#contactForm').addEventListener('submit', async event => {
   const status = $('#contactStatus');
   const button = $('#contactSubmit');
   const key = form.querySelector('[name="access_key"]').value.trim();
-  if (!key || key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+  if (!key || key === '1faacc3d-a7e3-4a80-bb81-62f27a50e736') {
     status.textContent = 'Contact form is not configured yet. Follow README.md to add your Web3Forms access key, or email michealezeray20@gmail.com directly.';
     toast('Add your Web3Forms access key to activate message delivery.');
     return;
