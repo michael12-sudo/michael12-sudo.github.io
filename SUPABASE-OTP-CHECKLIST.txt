@@ -1,0 +1,13 @@
+SUPABASE OTP CHECKLIST
+
+[ ] Replace both placeholders in auth-config.js with Project URL and publishable/anon key.
+[ ] Confirm Email provider is enabled in Supabase Authentication.
+[ ] Configure the email template to include {{ .Token }} for six-digit OTP.
+[ ] Set Site URL to https://michael12-sudo.github.io.
+[ ] Upload website files to the repository root.
+[ ] Preserve your configured auth-config.js when uploading other files.
+[ ] Wait for GitHub Pages deployment and hard-refresh the website.
+[ ] Test sign-up, OTP verification, sign-out, and sign-in.
+[ ] Optional: run supabase-setup.sql for private notes.
+
+Never put a Supabase service_role or secret key in this repository.

@@ -37,30 +37,43 @@ function toast(message) {
   toastTimer = setTimeout(() => el.classList.remove('show'), 3600);
 }
 
-// Contact form is intentionally a demo: it does not send or store messages.
-$('#contactForm').addEventListener('submit', event => {
+window.toast = toast;
+
+// Contact form: sends messages through Web3Forms (no custom server required).
+$('#contactForm').addEventListener('submit', async event => {
   event.preventDefault();
-  $('#contactStatus').textContent = 'Demo submitted locally. Connect a backend or form service to receive messages.';
-  toast('Demo only — no message was sent. Connect a form service to enable delivery.');
+  const form = event.currentTarget;
+  const status = $('#contactStatus');
+  const button = $('#contactSubmit');
+  const key = form.querySelector('[name="access_key"]').value.trim();
+  if (!key || key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+    status.textContent = 'Contact form is not configured yet. Follow README.md to add your Web3Forms access key, or email michealezeray20@gmail.com directly.';
+    toast('Add your Web3Forms access key to activate message delivery.');
+    return;
+  }
+  button.disabled = true;
+  button.textContent = 'Sending…';
+  status.textContent = 'Sending your message securely…';
+  try {
+    const response = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+    const result = await response.json();
+    if (response.ok && result.success) {
+      status.textContent = 'Thanks! Your message was sent. Micheale will get back to you.';
+      form.reset();
+      toast('Message sent successfully.');
+    } else {
+      throw new Error(result.message || 'The form service could not accept this message.');
+    }
+  } catch (error) {
+    status.textContent = 'Sorry, your message could not be sent. Please email michealezeray20@gmail.com directly and try again later.';
+    toast('Message not sent. Please use the direct email link.');
+  } finally {
+    button.disabled = false;
+    button.innerHTML = 'Send message <span>↗</span>';
+  }
 });
 
-// Demo authentication UI. Never use localStorage/password storage for real authentication.
-const tabs = $$('.auth-tab');
-tabs.forEach(tab => tab.addEventListener('click', () => {
-  tabs.forEach(t => t.classList.toggle('active', t === tab));
-  $('#loginForm').classList.toggle('hidden', tab.dataset.tab !== 'login');
-  $('#registerForm').classList.toggle('hidden', tab.dataset.tab !== 'register');
-}));
-$('#registerForm').addEventListener('submit', event => {
-  event.preventDefault();
-  $('#registerStatus').textContent = 'Demo only: registration is not connected to a secure authentication service.';
-  toast('Registration preview only. No account was created.');
-});
-$('#loginForm').addEventListener('submit', event => {
-  event.preventDefault();
-  $('#loginStatus').textContent = 'Demo only: sign-in is not connected to an authentication service.';
-  toast('Sign-in preview only. No login was performed.');
-});
+// Real member authentication is implemented in auth.js with Supabase OTP.
 
 // Premium micro-interactions: reading progress, back-to-top, ambient pointer glow.
 const progressBar = $('#scrollProgress');
