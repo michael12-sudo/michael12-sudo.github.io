@@ -7,13 +7,98 @@
   <meta name="description" content="Micheale Zeray — Electronics and Communication Engineering student exploring cybersecurity, secure communications, hardware security, and ethical hacking." />
   <meta property="og:title" content="Micheale Zeray | Security from the Signal Up" />
   <meta property="og:description" content="ECE, ethical hacking, hardware security, and resilient communications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://michael12-sudo.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="color-scheme" content="dark" />
   <title>MICHEALE ZERAY | Cybersecurity Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .skip-link {
+      position: absolute; left: 1rem; top: -5rem; z-index: 9999;
+      padding: .8rem 1rem; border-radius: .7rem; color: #fff;
+      background: #086bff; font-weight: 800; text-decoration: none;
+    }
+    .skip-link:focus { top: 1rem; }
+    .footer {
+      display: block !important; padding: 0 !important; overflow: hidden;
+      border-top: 1px solid rgba(44, 139, 255, .35);
+      background: radial-gradient(ellipse at 50% 0%, rgba(0, 101, 255, .12), transparent 55%), #050a14;
+    }
+    .footer-social-section {
+      padding: clamp(2.5rem, 6vw, 5rem) 1.25rem 2.8rem;
+      text-align: center; border-bottom: 1px solid rgba(113, 158, 220, .24);
+    }
+    .footer-social-section h2 {
+      margin: 0 0 .7rem; font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: -.04em; color: #f7faff;
+    }
+    .footer-social-section h2 span {
+      background: linear-gradient(90deg, #8fc5ff, #0784ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .footer-social-section > p {
+      margin: 0 auto 2rem; max-width: 45rem; color: #aabbd6;
+      font-size: clamp(.95rem, 2vw, 1.15rem);
+    }
+    .footer-social-links {
+      display: flex; justify-content: center; align-items: center;
+      flex-wrap: wrap; gap: .8rem; max-width: 75rem; margin: 0 auto;
+    }
+    .footer-social-link {
+      display: inline-flex; align-items: center; justify-content: center; gap: .65rem;
+      min-height: 3.4rem; padding: .75rem 1.1rem; border-radius: 1.1rem;
+      border: 1px solid rgba(0, 132, 255, .78); background: rgba(4, 17, 38, .82);
+      color: #f4f8ff !important; font-weight: 750; text-decoration: none !important;
+      box-shadow: 0 8px 28px rgba(0, 82, 210, .08);
+      transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+    .footer-social-link:hover, .footer-social-link:focus-visible {
+      transform: translateY(-3px); border-color: #55baff;
+      background: rgba(0, 93, 220, .18); box-shadow: 0 10px 28px rgba(0, 119, 255, .18);
+      outline: none;
+    }
+    .footer-social-icon {
+      display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+      color: #1597ff; font-size: 1.35rem; font-weight: 900; line-height: 1;
+    }
+    .footer-social-link.wa .footer-social-icon { color: #28df91; }
+    .footer-social-link.imo .footer-social-icon { color: #20b9ff; }
+    .footer-social-link.imo small { color: #9db7d9; font-size: .78rem; font-weight: 600; }
+    .footer-bottom {
+      display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
+      padding: 1.8rem clamp(1.25rem, 5vw, 4rem);
+      background: linear-gradient(100deg, rgba(4, 13, 29, .98), rgba(3, 10, 23, .92));
+    }
+    .footer-identity { display: flex; align-items: center; gap: 1rem; }
+    .footer-shield {
+      display: grid; place-items: center; flex: 0 0 3.2rem; height: 3.2rem;
+      border: 2px solid #078bff; border-radius: 1rem; color: #23a2ff;
+      font-size: 1.7rem; box-shadow: 0 0 22px rgba(0, 130, 255, .16);
+    }
+    .footer-identity strong { display: block; color: #f4f8ff; font-size: 1.2rem; }
+    .footer-identity p { margin: .15rem 0 0; color: #aabbd6; font-size: .92rem; }
+    .footer-copyright { color: #dbe8fa; text-align: center; }
+    .footer-copyright strong { color: #2c9cff; }
+    .footer-back-top { color: #3aa4ff !important; font-weight: 800; text-decoration: none !important; white-space: nowrap; }
+    .footer-back-top:hover { color: #b6e1ff !important; }
+    @media (max-width: 760px) {
+      .footer-bottom { flex-direction: column; align-items: flex-start; text-align: left; }
+      .footer-copyright { text-align: left; }
+      .footer-social-link { flex: 1 1 9rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .footer-social-link { transition: none; }
+      .footer-social-link:hover { transform: none; }
+    }
+  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="scroll-progress" id="scrollProgress"></div>
   <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
   <div class="noise"></div>
@@ -26,7 +111,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero section" id="home">
       <div class="hero-copy reveal">
         <div class="eyebrow"><span class="pulse"></span> CYBERSECURITY · ETHICAL HACKING · LEARNING IN PUBLIC</div>
@@ -117,20 +202,20 @@
     </section>
 
     <section class="section news-section" id="news">
-      <div class="section-heading reveal"><span class="section-index">06 / THREAT INTELLIGENCE</span><h2>Cybersecurity <span class="gradient-text">newsroom.</span></h2><p class="section-subtitle">A live feed of cybersecurity reporting and official advisories. Headlines are fetched from external RSS feeds when this page loads and refreshed periodically; always verify details with the original publisher.</p></div>
+      <div class="section-heading reveal"><span class="section-index">07 / THREAT INTELLIGENCE</span><h2>Cybersecurity <span class="gradient-text">newsroom.</span></h2><p class="section-subtitle">A live feed of cybersecurity reporting and official advisories. Headlines are fetched from external RSS feeds when this page loads and refreshed periodically; always verify details with the original publisher.</p></div>
       <div class="news-toolbar reveal"><div class="news-live-label"><span class="pulse"></span><span id="newsStatus" role="status" aria-live="polite">Connecting to live feeds…</span></div><button class="button button-ghost news-refresh" id="refreshNews" type="button">↻ Refresh news</button></div>
       <div class="news-grid" id="newsGrid" aria-live="polite"><article class="news-card news-placeholder"><span class="news-source">LIVE FEED</span><h3>Loading the latest security headlines…</h3><p>Fetching headlines from The Hacker News and CISA advisories.</p></article></div>
       <div class="news-sources"><span>Sources:</span><a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer">The Hacker News ↗</a><a href="https://www.cisa.gov/cybersecurity-advisories/all.xml" target="_blank" rel="noopener noreferrer">CISA Advisories ↗</a></div>
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="contact-panel reveal"><div><span class="section-index">07 / CONTACT</span><h2>Let's make the<br><span class="gradient-text">internet safer.</span></h2><p class="body-copy">I’m interested in mentors, ethical-hacking and CTF collaborators, research partners, and early-stage teams that care about secure systems and resilient communications.</p><div class="contact-note"><span class="pulse"></span> Open to learning, research & collaboration</div><div class="direct-contact"><a href="mailto:michealezeray20@gmail.com"><span class="direct-icon">✉</span><span><small>EMAIL</small><strong>michealezeray20@gmail.com</strong></span><span class="direct-arrow">↗</span></a><a href="tel:+251935804345"><span class="direct-icon">☎</span><span><small>PHONE</small><strong>+251 935 804 345</strong></span><span class="direct-arrow">↗</span></a><a href="https://www.linkedin.com/in/micheale-zeray/" target="_blank" rel="noopener noreferrer"><span class="direct-icon">in</span><span><small>LINKEDIN</small><strong>linkedin.com/in/micheale-zeray</strong></span><span class="direct-arrow">↗</span></a><a href="https://t.me/Real_MichaeI" target="_blank" rel="noopener noreferrer"><span class="direct-icon">➤</span><span><small>TELEGRAM</small><strong>@Real_MichaeI</strong></span><span class="direct-arrow">↗</span></a><a href="https://www.facebook.com/michael1212M" target="_blank" rel="noopener noreferrer"><span class="direct-icon">f</span><span><small>FACEBOOK</small><strong>facebook.com/michael1212M</strong></span><span class="direct-arrow">↗</span></a><a href="https://wa.me/251942413182" target="_blank" rel="noopener noreferrer"><span class="direct-icon">◉</span><span><small>WHATSAPP</small><strong>+251 942 413 182</strong></span><span class="direct-arrow">↗</span></a></div></div>
+      <div class="contact-panel reveal"><div><span class="section-index">08 / CONTACT</span><h2>Let's make the<br><span class="gradient-text">internet safer.</span></h2><p class="body-copy">I’m interested in mentors, ethical-hacking and CTF collaborators, research partners, and early-stage teams that care about secure systems and resilient communications.</p><div class="contact-note"><span class="pulse"></span> Open to learning, research & collaboration</div><div class="direct-contact"><a href="mailto:michealezeray20@gmail.com"><span class="direct-icon">✉</span><span><small>EMAIL</small><strong>michealezeray20@gmail.com</strong></span><span class="direct-arrow">↗</span></a><a href="tel:+251935804345"><span class="direct-icon">☎</span><span><small>PHONE</small><strong>+251 935 804 345</strong></span><span class="direct-arrow">↗</span></a><a href="https://www.linkedin.com/in/micheale-zeray/" target="_blank" rel="noopener noreferrer"><span class="direct-icon">in</span><span><small>LINKEDIN</small><strong>linkedin.com/in/micheale-zeray</strong></span><span class="direct-arrow">↗</span></a><a href="https://t.me/Real_MichaeI" target="_blank" rel="noopener noreferrer"><span class="direct-icon">➤</span><span><small>TELEGRAM</small><strong>@Real_MichaeI</strong></span><span class="direct-arrow">↗</span></a><a href="https://www.facebook.com/michael1212M" target="_blank" rel="noopener noreferrer"><span class="direct-icon">f</span><span><small>FACEBOOK</small><strong>facebook.com/michael1212M</strong></span><span class="direct-arrow">↗</span></a><a href="https://wa.me/251942413182" target="_blank" rel="noopener noreferrer"><span class="direct-icon">◉</span><span><small>WHATSAPP</small><strong>+251 942 413 182</strong></span><span class="direct-arrow">↗</span></a><a href="https://imo.im/" target="_blank" rel="noopener noreferrer" title="imo username: miki1212"><span class="direct-icon">imo</span><span><small>IMO USERNAME</small><strong>@miki1212</strong></span><span class="direct-arrow">↗</span></a></div></div>
         <form id="contactForm" class="contact-form"><input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY"><input type="hidden" name="subject" value="New portfolio message — Micheale Zeray"><input type="checkbox" name="botcheck" class="hidden" style="display:none"><label for="contactName">Your name</label><input id="contactName" name="name" placeholder="Jane Doe" autocomplete="name" required /><label for="contactEmail">Email address</label><input id="contactEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required /><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="4" placeholder="Tell me what you're working on..." required></textarea><button class="button button-primary" id="contactSubmit" type="submit">Send message <span>↗</span></button><p class="form-hint" id="contactStatus">To activate message delivery, replace YOUR_WEB3FORMS_ACCESS_KEY with your Web3Forms access key. You can also email michealezeray20@gmail.com directly.</p></form>
       </div>
     </section>
 
     <section class="section account-section" id="account">
-      <div class="section-heading reveal"><span class="section-index">08 / SECURE MEMBER PORTAL</span><h2>Your own <span class="gradient-text">secure space.</span></h2><p class="section-subtitle">Create an account or sign in using a one-time email code. Your private notes are saved to your account and available when you return.</p></div>
+      <div class="section-heading reveal"><span class="section-index">09 / SECURE MEMBER PORTAL</span><h2>Your own <span class="gradient-text">secure space.</span></h2><p class="section-subtitle">Create an account or sign in using a one-time email code. Your private notes are saved to your account and available when you return.</p></div>
       <div class="account-card reveal">
         <div class="account-intro"><span class="section-index">IDENTITY / ACCESS</span><h2>Access built<br>for <span class="gradient-text">you.</span></h2><p>Sign in using an email verification code. Your account and private notes are managed by Supabase, not by this static website.</p><div class="account-feature-list"><span>◈ Email one-time code (OTP)</span><span>◈ Persistent sign-in sessions</span><span>◈ Private notes saved to your account</span><span>◈ Secure sign out</span></div><div class="account-graphic">◈</div></div>
         <div class="account-panel">
@@ -148,18 +233,28 @@
     </section>
   </main>
 
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M<span>_</span></span><span>ZERAY<span class="brand-dot">.</span></span></a><p>Built with curiosity. Guided by ethics. <span class="footer-tagline">Security engineered from the signal up.</span></p><div class="footer-right"><a href="mailto:michealezeray20@gmail.com">Email</a><a href="https://www.linkedin.com/in/micheale-zeray/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://t.me/Real_MichaeI" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="https://www.facebook.com/michael1212M" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="https://wa.me/251942413182" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><span>© <span id="year"></span> 
-
-<a href="https://imo.im/" 
-   target="_blank" 
-   rel="noopener noreferrer"
-   class="social-link imo-link"
-   aria-label="Contact Micheale Zeray on imo">
-  <i class="fas fa-comment-dots"></i>
-  <span>imo</span>
-  <small>@miki1212</small>
-</a>
-Micheale Zeray</span><a href="#home">Back to top ↑</a></div></footer>
+  <footer class="footer">
+    <section class="footer-social-section" aria-labelledby="footer-connect-title">
+      <h2 id="footer-connect-title">Stay <span>Connected</span></h2>
+      <p>Follow me for cybersecurity learning, projects, research, and new ideas.</p>
+      <nav class="footer-social-links" aria-label="Social and contact links">
+        <a class="footer-social-link" href="mailto:michealezeray20@gmail.com"><span class="footer-social-icon" aria-hidden="true">✉</span><span>Email</span></a>
+        <a class="footer-social-link" href="https://www.linkedin.com/in/micheale-zeray/" target="_blank" rel="noopener noreferrer"><span class="footer-social-icon" aria-hidden="true">in</span><span>LinkedIn</span></a>
+        <a class="footer-social-link" href="https://t.me/Real_MichaeI" target="_blank" rel="noopener noreferrer"><span class="footer-social-icon" aria-hidden="true">➤</span><span>Telegram</span></a>
+        <a class="footer-social-link" href="https://www.facebook.com/michael1212M" target="_blank" rel="noopener noreferrer"><span class="footer-social-icon" aria-hidden="true">f</span><span>Facebook</span></a>
+        <a class="footer-social-link wa" href="https://wa.me/251942413182" target="_blank" rel="noopener noreferrer"><span class="footer-social-icon" aria-hidden="true">◉</span><span>WhatsApp</span></a>
+        <a class="footer-social-link imo" href="https://imo.im/" target="_blank" rel="noopener noreferrer" aria-label="Open imo; username miki1212"><span class="footer-social-icon" aria-hidden="true">imo</span><span>imo <small>@miki1212</small></span></a>
+      </nav>
+    </section>
+    <div class="footer-bottom">
+      <div class="footer-identity">
+        <span class="footer-shield" aria-hidden="true">♙</span>
+        <div><strong>Micheale Zeray</strong><p>Cybersecurity Portfolio · ECE × Security</p></div>
+      </div>
+      <p class="footer-copyright">© <strong><span id="year"></span></strong> Micheale Zeray</p>
+      <a class="footer-back-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
   <button class="back-top" id="backTop" aria-label="Back to top" title="Back to top">↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
